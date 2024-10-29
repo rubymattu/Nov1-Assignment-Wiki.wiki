@@ -4,11 +4,11 @@
 ## This is an assignment wiki page for VCC.
 
 <h1 id="installation">Installation</h1>
-Download: Find and download the software file, usually in the Downloads folder. <br> <br>
-Run: Locate and double-click the software file. <br><br>
-Follow instructions: A dialog box will appear with instructions for installing the software. Follow the instructions to install the software. <br><br>
-Test: Launch the software and test it to make sure it works properly. You can explore the software's features and perform basic tasks. <br><br>
-Cleanup: After installation, you may need to perform cleanup tasks, such as deleting installation files or configuring a backup. <br><br>
+1. Download: Find and download the software file, usually in the Downloads folder. <br> <br>
+2. Run: Locate and double-click the software file. <br><br>
+3. Follow instructions: A dialog box will appear with instructions for installing the software. Follow the      instructions to install the software. <br><br>
+4. Test: Launch the software and test it to make sure it works properly. You can explore the software's features and perform basic tasks. <br><br>
+5. Cleanup: After installation, you may need to perform cleanup tasks, such as deleting installation files or configuring a backup. <br><br>
 
 <h1 id="contributing">Contributing</h1>
 <p>Raveena Mattu</p>
