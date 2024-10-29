@@ -1,6 +1,6 @@
 ## Table of Contents
 
-Installation <br>
-Contributing <br>
-Credits <br>
-License 
+<a href ="#installation">Installation </a><br>
+<a href ="#contributing">Contributing <br>
+<a href ="#credits">Credits <br>
+<a href ="#license">License 
