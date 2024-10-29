@@ -26,6 +26,6 @@
 - <a href="https://github.com/alecthomas/kingpin "> kingpin</a> for commands and args<br>
 <h1 id="license">License</h1>
 
-1. Mozilla Public License 2.0 <br>
+Mozilla Public License 2.0 <br>
 
 
