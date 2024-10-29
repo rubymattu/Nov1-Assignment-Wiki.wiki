@@ -20,7 +20,7 @@
 <p>Some text</p>
 <p>Some text</p>
 <h1 id="credits">Credits</h1>
-[git2go](https://github.com/libgit2/git2go) for git interface
+<a>git2go</a>(https://github.com/libgit2/git2go) for git interface
 [promptui](https://github.com/manifoldco/promptui) for prompt framework
 [diffparser](https://github.com/waigani/diffparser) for diff parsing
 [fuzzy](https://github.com/sahilm/fuzzy) for fuzzy search
