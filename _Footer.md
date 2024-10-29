@@ -1,1 +1,1 @@
-<center>Copyright rubyMattu
+<center>Copyright rubyMattu</center>
