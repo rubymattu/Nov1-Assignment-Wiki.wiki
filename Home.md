@@ -2,9 +2,9 @@
 
 ## Project Name- Wiki for Assignment3
 ## This is an assignment wiki page for VCC.
-## Table of Contents
-## Installation
-## Contributing
-## Credits
-## License
+
+<h1 id="installation">Installation</h1>
+<h1 id="contributing">Contributing</h1>
+<h1 id="credits">Credits</h1>
+<h1 id="license">License</h1>
 
