@@ -1,9 +1,6 @@
 ## Table of Contents
 
-Text 1 <br>
-Text 1 <br>
-Text 1 <br>
-Text 1 <br>
-Text 1 <br>
-Text 1 <br>
-Text 1 <br>
+Installation <br>
+Contributing <br>
+Credits <br>
+License 
