@@ -28,12 +28,12 @@
 <p>Some text</p>
 <p>Some text</p>
 <h1 id="license">License</h1>
-1.GNU AGPLv3
-2.GNU GPLv3
-3.GNU LPLv3
-4.Mozilla Public License 2.0
-5.Apache License 2.0
-6.MIT license
-7.Boost Software License 1.0
-8.The Unlicense
+1. GNU AGPLv3 <br>
+2. GNU GPLv3 <br>
+3. GNU LPLv3 <br>
+4. Mozilla Public License 2.0 <br>
+5. Apache License 2.0 <br>
+6. MIT license <br>
+7. Boost Software License 1.0 <br>
+8. The Unlicense <br>
 
