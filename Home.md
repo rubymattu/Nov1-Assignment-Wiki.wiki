@@ -20,11 +20,11 @@
 <p>Some text</p>
 <p>Some text</p>
 <h1 id="credits">Credits</h1>
-- <a href="https://github.com/libgit2/git2go"> git2go </a> for git interface
-- <a href="https://github.com/manifoldco/promptui"> promptui </a> for prompt framework
-- <a href="https://github.com/waigani/diffparser"> diffparser </a> for diff parsing
-- <a href="https://github.com/sahilm/fuzzy"> fuzzy </a> for fuzzy search
-- <a href="https://github.com/alecthomas/kingpin "> kingpin </a> for commands and args
+- <a href="https://github.com/libgit2/git2go"> git2go </a> for git interface<br>
+- <a href="https://github.com/manifoldco/promptui"> promptui </a> for prompt framework<br>
+- <a href="https://github.com/waigani/diffparser"> diffparser </a> for diff parsing<br>
+- <a href="https://github.com/sahilm/fuzzy"> fuzzy </a> for fuzzy search<br>
+- <a href="https://github.com/alecthomas/kingpin "> kingpin </a> for commands and args<br>
 <h1 id="license">License</h1>
 1. GNU AGPLv3 <br>
 2. GNU GPLv3 <br>
