@@ -25,12 +25,7 @@
 - <a href="https://github.com/sahilm/fuzzy">fuzzy</a> for fuzzy search<br>
 - <a href="https://github.com/alecthomas/kingpin "> kingpin</a> for commands and args<br>
 <h1 id="license">License</h1>
-1. GNU AGPLv3 <br>
-2. GNU GPLv3 <br>
-3. GNU LPLv3 <br>
-4. Mozilla Public License 2.0 <br>
-5. Apache License 2.0 <br>
-6. MIT license <br>
-7. Boost Software License 1.0 <br>
-8. The Unlicense <br>
+
+1. Mozilla Public License 2.0 <br>
+
 
